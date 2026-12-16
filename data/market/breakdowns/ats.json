@@ -1,13 +1,13 @@
 {
- "date": "2026-12-14",
+ "date": "2026-12-16",
  "by_ats": {
-  "Workday": 281381,
-  "iCIMS": 230913,
-  "Greenhouse": 225938,
-  "Paylocity": 96002,
-  "Lever": 86502,
-  "BambooHR": 58166,
-  "Ashby": 56879,
-  "Join": 44521
+  "Workday": 257207,
+  "iCIMS": 235362,
+  "Greenhouse": 226688,
+  "Paylocity": 97128,
+  "Lever": 87301,
+  "BambooHR": 59049,
+  "Ashby": 57617,
+  "Join": 44066
  }
 }
