@@ -1,22 +1,22 @@
 {
  "date": "2026-12-16",
- "total_postings": 1064418,
- "software_roles": 63465,
- "distinct_employers": 40003,
+ "total_postings": 938301,
+ "software_roles": 57385,
+ "distinct_employers": 38602,
  "by_ats": {
-  "Workday": 257207,
-  "iCIMS": 235362,
-  "Greenhouse": 226688,
-  "Paylocity": 97128,
-  "Lever": 87301,
-  "BambooHR": 59049,
-  "Ashby": 57617,
-  "Join": 44066
+  "iCIMS": 234975,
+  "Greenhouse": 225057,
+  "Workday": 136124,
+  "Paylocity": 97016,
+  "Lever": 86828,
+  "BambooHR": 58860,
+  "Ashby": 57474,
+  "Join": 41967
  },
  "by_skill_level": {
-  "mid": 619162,
-  "senior": 305684,
-  "entry": 121250,
-  "intern": 18322
+  "mid": 547498,
+  "senior": 269363,
+  "entry": 106168,
+  "intern": 15272
  }
 }
