@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-22",
+ "total_postings": 1001701,
+ "software_roles": 60333,
+ "distinct_employers": 40299,
+ "by_ats": {
+  "Greenhouse": 218462,
+  "iCIMS": 218285,
+  "Workday": 127914,
+  "Workable": 107463,
+  "Paylocity": 95358,
+  "Lever": 84581,
+  "BambooHR": 57966,
+  "Ashby": 55080,
+  "Join": 36592
+ },
+ "by_skill_level": {
+  "mid": 592709,
+  "senior": 284589,
+  "entry": 108852,
+  "intern": 15551
+ }
+}
