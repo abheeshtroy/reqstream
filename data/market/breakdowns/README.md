@@ -2,7 +2,7 @@
 
 Auto-generated derived data from daily snapshots.
 
-**Last updated:** 2026-12-23
-- 986,734 total postings
-- 59,440 software roles
-- 39,090 distinct employers
+**Last updated:** 2026-12-24
+- 991,398 total postings
+- 59,699 software roles
+- 39,083 distinct employers
