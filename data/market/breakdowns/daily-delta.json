@@ -1,7 +1,7 @@
 {
- "date": "2026-12-31",
- "prev_date": "2026-12-30",
- "postings_delta": -9926,
- "sw_delta": -682,
- "employer_delta": -205
+ "date": "2027-01-01",
+ "prev_date": "2026-12-31",
+ "postings_delta": 86716,
+ "sw_delta": 2222,
+ "employer_delta": 4661
 }
